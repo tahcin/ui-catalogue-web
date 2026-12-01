@@ -92,7 +92,7 @@ const safeUrl = u => /^https?:\/\//.test(u || "") ? u : "";
 let D = [], A = [], tab = "designs", sec = "", list = [], shown = 0, cur = -1;
 const PAGE = 60;
 
-const BASE = "https://raw.githubusercontent.com/tahcin/ui-catalogue/37206dff4fe7dead2f636f74d2c4ec12f41b7272/";
+const BASE = "https://raw.githubusercontent.com/tahcin/ui-catalogue-archive/44604e4e33daaf2dd11e58e119872b6d556901aa/";
 const fix = u => u && !/^https?:/.test(u) ? BASE + u : u;
 fetch("data.json").then(r => r.json()).then(j => {
   D = j.designs; A = j.apps;
